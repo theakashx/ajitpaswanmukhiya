@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ajit Paswan Mukhiya | Public Leader & Social Worker</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?
+family=Poppins:wght@300;400;500;600;700&family=Mukta:wght@400;500;600;700&display=swap"
+rel="stylesheet">    
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+scroll-behavior: smooth;
+}
+body {
+font-family: 'Poppins', sans-serif;
+background: #faf7f2;
+color: #3d2b1f;
+overflow-x: hidden;
+}
+:root {
+--saffron: #c75a1b;
+--green: #5c6735;
+--cream: #f3e3d0;
+--gold: #d89c3d;
+--brown: #3d2b1f;
+--white: #ffffff;
+--shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+h1, h2, h3, h4 {
+font-family: 'Mukta', sans-serif;
+}
+section {
+padding: 100px 8%;
+}
+.section-title {
+text-align: center;
+margin-bottom: 60px;
+}
+.section-title h2 {
+font-size: 3rem;
+color: var(--saffron);
+margin-bottom: 10px;
+}
+.section-title p {
+color: #6d5c4f;
+font-size: 1.05rem;
+}
+/* NAVBAR */
+nav {
+position: fixed;
+width: 100%;
+top: 0;
+z-index: 1000;
+background: rgba(255,255,255,0.85);
+backdrop-filter: blur(10px);
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 18px 8%;
+box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+nav h1 {
+color: var(--saffron);
+font-size: 1.6rem;
+}
+nav ul {
+display: flex;
+gap: 25px;
+list-style: none;
+}
+nav ul li a {
+text-decoration: none;
+color: var(--brown);
+font-weight: 500;
+transition: 0.3s;
+}
+nav ul li a:hover {
+color: var(--saffron);
+}
+/* HAMBURGER MENU */
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  z-index: 1200;
+}
+
+.hamburger span {
+  width: 28px;
+  height: 3px;
+  background: var(--saffron);
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 280px;
+  height: 100vh;
+  background: rgba(255,255,255,0.97);
+  backdrop-filter: blur(14px);
+  padding: 120px 40px;
+  transition: 0.4s ease;
+  z-index: 1100;
+  box-shadow: -10px 0 30px rgba(0,0,0,0.1);
+}
+
+.mobile-menu.active {
+  right: 0;
+}
+
+.mobile-menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.mobile-menu ul li a {
+  text-decoration: none;
+  color: var(--brown);
+  font-size: 1.1rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.mobile-menu ul li a:hover {
+  color: var(--saffron);
+  padding-left: 5px;
+}
+
+/* HAMBURGER ANIMATION */
+
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translateY(11px);
+}
+
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-11px);
+}
+/* HERO */
+.hero {
+min-height: 100vh;
+background:
+linear-gradient(rgba(243,227,208,0.72), rgba(243,227,208,0.72)),
+url('assets/images/banner.jpg') center/cover no-repeat;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 120px 8% 80px;
+position: relative;
+overflow: hidden;
+}
+.hero::after {
+content: '';
+position: absolute;
+bottom: 0;
+left: 0;
+width: 100%;
+height: 10px;
+background: linear-gradient(to right,
+#ff9933,
+white,
+#138808);
+}
+.hero-text {
+max-width: 700px;
+z-index: 2;
+}
+.hero-text h1 {
+font-size: 5rem;
+line-height: 1.1;
+color: var(--saffron);
+margin-bottom: 25px;
+}
+.hero-text h1 span {
+color: var(--green);
+}
+.hero-text p {
+font-size: 1.2rem;
+line-height: 1.9;
+margin-bottom: 35px;
+color: #4f4034;
+}
+.hero-buttons {
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+}
+.btn {
+padding: 15px 30px;
+border-radius: 50px;
+text-decoration: none;
+font-weight: 600;
+transition: 0.3s;
+display: inline-block;
+}
+.btn-primary {
+background: var(--saffron);
+color: white;
+box-shadow: var(--shadow);
+}
+.btn-primary:hover {
+transform: translateY(-4px);
+background: #ab4910;
+}
+.btn-secondary {
+border: 2px solid var(--green);
+color: var(--green);
+}
+.btn-secondary:hover {
+background: var(--green);
+color: white;
+}
+.hero-image {
+width: 450px;
+position: relative;
+z-index: 2;
+}
+.hero-image img {
+width: 100%;
+border-radius: 30px;
+box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+/* ABOUT */
+.about-container {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+gap: 50px;
+align-items: center;
+}
+.about-image img {
+width: 100%;
+border-radius: 25px;
+box-shadow: var(--shadow);
+}
+.about-text h3 {
+font-size: 2.5rem;
+color: var(--green);
+margin-bottom: 25px;
+}
+.about-text p {
+line-height: 2;
+margin-bottom: 18px;
+color: #5a4d42;
+}
+.stats {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+gap: 25px;
+margin-top: 40px;
+}
+.stat-card {
+background: white;
+padding: 30px;
+border-radius: 20px;
+text-align: center;
+box-shadow: var(--shadow);
+}
+.stat-card h2 {
+color: var(--saffron);
+font-size: 2.5rem;
+}
+.stat-card p {
+margin-top: 10px;
+color: #6d5c4f;
+}
+/* TIMELINE */
+.timeline {
+position: relative;
+max-width: 1200px;
+margin: auto;
+}
+.timeline::after {
+content: '';
+position: absolute;
+width: 6px;
+background: var(--gold);
+top: 0;
+bottom: 0;
+left: 50%;
+margin-left: -3px;
+}
+.timeline-item {
+padding: 20px 40px;
+position: relative;
+width: 50%;
+}
+.timeline-item::after {
+content: '';
+position: absolute;
+width: 25px;
+height: 25px;
+right: -17px;
+background: white;
+border: 4px solid var(--saffron);
+top: 30px;
+border-radius: 50%;
+z-index: 1;
+}
+.left {
+left: 0;
+}
+.right {
+left: 50%;
+}
+.right::after {
+left: -16px;
+}
+.timeline-content {
+background: white;
+padding: 30px;
+border-radius: 20px;
+box-shadow: var(--shadow);
+}
+.timeline-content h3 {
+color: var(--saffron);
+margin-bottom: 12px;
+font-size: 1.8rem;
+}
+.timeline-content p {
+line-height: 1.8;
+color: #5d5248;
+}
+/* WORKS */
+.works-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+gap: 30px;
+}
+.work-card {
+background: white;
+border-radius: 25px;
+overflow: hidden;
+box-shadow: var(--shadow);
+transition: 0.4s;
+}
+.work-card:hover {
+transform: translateY(-10px);
+}
+.work-card img {
+width: 100%;
+height: 240px;
+object-fit: cover;
+}
+.work-content {
+padding: 30px;
+}
+.work-content h3 {
+color: var(--green);
+margin-bottom: 15px;
+}
+.work-content p {
+    color: #635549;
+line-height: 1.8;
+}
+/* EVENTS */
+.events-container {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+gap: 30px;
+}
+.event-card {
+background: linear-gradient(135deg,#fff,#f8f3ed);
+border-left: 6px solid var(--saffron);
+padding: 30px;
+border-radius: 20px;
+box-shadow: var(--shadow);
+}
+.event-card h3 {
+color: var(--saffron);
+margin-bottom: 12px;
+}
+.event-card span {
+display: inline-block;
+margin-bottom: 15px;
+color: var(--green);
+font-weight: 600;
+}
+/* GALLERY */
+.gallery-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+gap: 20px;
+}
+.gallery-grid img {
+width: 100%;
+height: 280px;
+object-fit: cover;
+border-radius: 20px;
+transition: 0.4s;
+box-shadow: var(--shadow);
+}
+.gallery-grid img:hover {
+transform: scale(1.04);
+}
+/* ARTICLES */
+.articles-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+gap: 30px;
+}
+.article-card {
+background: white;
+padding: 35px;
+border-radius: 25px;
+box-shadow: var(--shadow);
+}
+.article-card h3 {
+color: var(--green);
+margin-bottom: 20px;
+}
+.article-card p {
+line-height: 1.9;
+color: #625447;
+}
+/* TESTIMONIALS */
+.testimonials {
+background: linear-gradient(rgba(92,103,53,0.93), rgba(92,103,53,0.93)),
+url('assets/images/banner.png') center/cover;
+color: white;
+}
+.testimonial-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+gap: 30px;
+}
+.testimonial-card {
+background: rgba(255,255,255,0.1);
+padding: 35px;
+border-radius: 25px;
+backdrop-filter: blur(10px);
+}
+.testimonial-card p {
+line-height: 1.9;
+margin-bottom: 20px;
+}
+.testimonial-card h4 {
+color: #ffd89e;
+}
+/* CONTACT */
+.contact-container {
+display: grid;
+grid-template-columns: repeat(auto-fit,minmax(320px,1fr));
+gap: 50px;
+}
+.contact-info h3 {
+color: var(--saffron);
+font-size: 2rem;
+margin-bottom: 25px;
+}
+.contact-info p {
+line-height: 2;
+margin-bottom: 15px;
+}
+form {
+background: white;
+padding: 40px;
+border-radius: 25px;
+box-shadow: var(--shadow);
+}
+form input,
+form textarea {
+width: 100%;
+padding: 15px;
+margin-bottom: 20px;
+border-radius: 12px;
+border: 1px solid #ddd;
+font-family: inherit;
+}
+form button {
+border: none;
+cursor: pointer;
+}
+/* FOOTER */
+footer {
+background: #2e241d;
+color: white;
+padding: 50px 8%;
+text-align: center;
+}
+footer h2 {
+color: #ffb46d;
+margin-bottom: 15px;
+}
+footer p {
+color: #ddd;
+line-height: 1.8;
+}
+/* SCROLL */
+.fade {
+opacity: 0;
+transform: translateY(40px);
+transition: all 1s ease;
+}
+.fade.show {
+opacity: 1;
+transform: translateY(0);
+}
+/* RESPONSIVE */
+
+@media(max-width: 1000px){
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 50px;
+  }
+
+  .hero-text h1 {
+    font-size: 3.5rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .timeline::after {
+    left: 31px;
+  }
+
+  .timeline-item {
+    width: 100%;
+    padding-left: 70px;
+    padding-right: 25px;
+  }
+
+  .timeline-item::after {
+    left: 15px;
+  }
+
+  .right {
+    left: 0%;
+  }
+
+  /* HIDE DESKTOP MENU */
+  nav ul {
+    display: none;
+  }
+
+  /* SHOW HAMBURGER */
+  .hamburger {
+    display: flex;
+  }
+
+}
+@media(max-width: 600px){
+.hero-text h1 {
+font-size: 2.7rem;
+}
+.section-title h2 {
+font-size: 2.2rem;
+}
+.hero-image {
+width: 100%;
+}
+}
+</style>
+</head>
+
+<body>
+<nav>
+<h1>Ajit Paswan Mukhiya</h1>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#journey">Journey</a></li>
+<li><a href="#works">Works</a></li>
+<li><a href="#events">Programs</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#articles">Articles</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+<div class="hamburger" id="hamburger">
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#journey">Journey</a></li>
+    <li><a href="#works">Works</a></li>
+    <li><a href="#events">Programs</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#articles">Articles</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div>
+<!-- HERO -->
+<section class="hero">
+<div class="hero-text fade">
+<h1>
+ जनता का साथ,<br>
+<span>प्रदेश का विकास</span>
+</h1>
+<p>
+ Three-term Mukhiya, social worker, and grassroots public leader
+dedicated to village development, public welfare, education, awareness, and
+social harmony since 2006.
+</p>
+<div class="hero-buttons">
+<a href="#journey" class="btn btn-primary">View Journey</a>
+<a href="#works" class="btn btn-secondary">Development Works</a>
+</div>
+</div>
+<div class="hero-image fade">
+<img src="assets/images/profile.jpg" alt="Ajit Paswan Mukhiya">
+</div>
+</section>
+<!-- ABOUT -->
+<section id="about">
+<div class="section-title fade">
+<h2>About The Leader</h2>
+<p>Grassroots leadership built on trust, service, and commitment.</p>
+</div>
+<div class="about-container">
+<div class="about-image fade">
+<img src="assets/images/banner.png" alt="About Ajit Paswan">
+</div>
+<div class="about-text fade">
+<h3>15 Years of Public Service</h3>
+<p>
+ Ajit Paswan Mukhiya has remained deeply connected with the people and
+their issues for nearly two decades. Beginning his public leadership journey in
+2006, he served three consecutive terms as Gram Pradhan/Mukhiya and worked
+continuously for village welfare, social awareness, education, infrastructure,
+and public unity.
+</p>
+<p>
+ Along with developmental initiatives, he actively organized cultural
+and social harmony programs such as Buddha Purnima celebrations, Holi Samaroh,
+youth awareness meetings, and community welfare activities.
+</p>
+<div class="stats">
+<div class="stat-card">
+<h2>15+</h2>
+<p>Years of Service</p>
+</div>
+<div class="stat-card">
+<h2>3</h2>
+<p>Consecutive Terms</p>
+</div>
+<div class="stat-card">
+<h2>100+</h2>
+<p>Community Programs</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TIMELINE -->
+<section id="journey">
+<div class="section-title fade">
+<h2>Political Journey</h2>
+<p>A timeline of leadership, development, and social commitment.</p>
+</div>
+<div class="timeline">
+<div class="timeline-item left fade">
+<div class="timeline-content">
+<h3>2006</h3>
+<p>First elected as Gram Pradhan/Mukhiya and began initiatives for
+village infrastructure, sanitation, and public welfare.</p>
+</div>
+</div>
+<div class="timeline-item right fade">
+<div class="timeline-content">
+<h3>2011</h3>
+<p>Re-elected for a second consecutive term with growing public trust
+and stronger development programs.</p>
+</div>
+</div>
+<div class="timeline-item left fade">
+<div class="timeline-content">
+<h3>2013–2015</h3>
+<p>Organized major social awareness campaigns, Buddha Purnima
+functions, Holi Samaroh, and community welfare initiatives.</p>
+</div>
+</div>
+<div class="timeline-item right fade">
+<div class="timeline-content">
+<h3>2016</h3>
+<p>Won third consecutive term and accelerated village development and
+grassroots participation.</p>
+</div>
+</div>
+<div class="timeline-item left fade">
+<div class="timeline-content">
+<h3>2017–2021</h3>
+<p>Focused on public grievance support, welfare activities, social
+harmony, education, and rural empowerment.</p>
+</div>
+</div>
+<div class="timeline-item right fade">
+<div class="timeline-content">
+<h3>Present</h3>
+<p>Continues active public engagement as a social worker and
+grassroots voice for the people.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- WORKS -->
+<section id="works">
+<div class="section-title fade">
+<h2>Development & Welfare Works</h2>
+<p>Dedicated efforts toward village growth and social progress.</p>
+</div>
+<div class="works-grid">
+<div class="work-card fade">
+<img src="assets/images/IMG_2143.jpeg">
+<div class="work-content">
+<h3>Infrastructure Development</h3>
+<p>
+ Focused on village roads, sanitation, drainage, and public utility
+improvements for better rural living.
+</p>
+</div>
+</div>
+<div class="work-card fade">
+<img src="assets/images/IMG_1957.jpeg">
+<div class="work-content">
+<h3>Education & Awareness</h3>
+<p>
+ Organized awareness campaigns and educational support initiatives
+encouraging youth participation and learning.
+</p>
+</div>
+</div>
+<div class="work-card fade">
+<img src="assets/images/IMG_1958.jpeg">
+<div class="work-content">
+<h3>Social Welfare Programs</h3>
+<p>
+ Conducted welfare activities and public outreach programs focused on
+social harmony and public service.
+</p>
+</div>
+</div>
+</div>
+</section>
+<!-- EVENTS -->
+<section id="events">
+<div class="section-title fade">
+<h2>Programs & Social Functions</h2>
+<p>Celebrating unity, awareness, culture, and community participation.</p>
+</div>
+<div class="events-container">
+<div class="event-card fade">
+<h3>Buddha Purnima Celebration</h3>
+<span>Annual Program</span>
+<p>
+ Organizing social harmony and spiritual awareness events bringing
+together people from different communities.
+</p>
+</div>
+<div class="event-card fade">
+<h3>Holi Samaroh</h3>
+<span>Cultural Gathering</span>
+<p>
+ Promoting brotherhood, celebration, and cultural unity through annual
+Holi functions and public participation.
+</p>
+</div>
+<div class="event-card fade">
+<h3>Youth Awareness Campaigns</h3>
+<span>Community Outreach</span>
+<p>
+ Conducted educational and social awareness activities focused on
+village youth and community empowerment.
+</p>
+</div>
+</div>
+</section>
+<!-- GALLERY -->
+<section id="gallery">
+<div class="section-title fade">
+<h2>Media Gallery</h2>
+<p>Moments of leadership, social work, and public engagement.</p>
+</div>
+<div class="gallery-grid">
+<img class="fade" src="assets/images/IMG_1975.jpeg">
+<img class="fade" src="assets/images/IMG_1978.jpeg">
+<img class="fade" src="assets/images/IMG_1998.jpeg">
+<img class="fade" src="assets/images/IMG_2045.jpeg">
+<img class="fade" src="assets/images/IMG_2094.jpeg">
+<img class="fade" src="assets/images/IMG_2147.jpeg">
+<img class="fade" src="assets/images/IMG_1971.jpeg">
+<img class="fade" src="assets/images/IMG_1917(1).jpeg">
+</div>
+</section>
+<!-- ARTICLES -->
+<section id="articles">
+<div class="section-title fade">
+<h2>Thoughts & Articles</h2>
+<p>Ideas centered on public welfare and rural development.</p>
+</div>
+<div class="articles-grid">
+<div class="article-card fade">
+<h3>Importance of Education</h3>
+<p>
+ Education is the strongest foundation for social progress and village
+empowerment. Every child deserves equal opportunity and awareness.
+</p>
+</div>
+<div class="article-card fade">
+<h3>Unity in Society</h3>
+<p>
+ Festivals, social functions, and cultural programs create harmony and
+strengthen collective identity in rural communities.
+</p>
+</div>
+<div class="article-card fade">
+<h3>Grassroots Democracy</h3>
+<p>
+ True democracy begins from villages where public participation and
+accountability directly shape development.
+</p>
+</div>
+</div>
+</section>
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+<div class="section-title fade">
+<h2 style="color:white;">Public Voices</h2>
+<p style="color:#f1f1f1;">What people say about his leadership and
+service.</p>
+</div>
+<div class="testimonial-grid">
+<div class="testimonial-card fade">
+<p>
+ “He remained connected with villagers throughout his tenure and always
+listened to public issues seriously.”
+</p>
+<h4>— Local Resident</h4>
+</div>
+<div class="testimonial-card fade">
+<p>
+ “His social awareness and cultural programs created unity and positive
+participation among youth.”
+</p>
+<h4>— Community Member</h4>
+</div>
+<div class="testimonial-card fade">
+<p>
+ “Ajit Paswan Mukhiya worked consistently for village development and
+public welfare for many years.”
+</p>
+<h4>— Senior Citizen</h4>
+</div>
+</div>
+</section>
+<!-- CONTACT -->
+<section id="contact">
+<div class="section-title fade">
+<h2>Public Connect</h2>
+<p>Connect for social initiatives, public issues, and community
+participation.</p>
+</div>
+<div class="contact-container">
+<div class="contact-info fade">
+<h3>Get In Touch</h3>
+<p><strong>Name:</strong> Ajit Kumar Paswan</p>
+<p><strong>Role:</strong> Former Mukhiya</p>
+<p><strong>Location:</strong> Madhubani, Bihar</p>
+<p><strong>Facebook:</strong> Ajit Paswan Mukhiya</p>
+<p><strong>Instagram:</strong> @ajitpaswanmukhiya</p>
+</div>
+<form class="fade">
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="6" placeholder="Your Message"></textarea>
+<button class="btn btn-primary">Send Message</button>
+</form>
+</div>
+</section>
+<!-- FOOTER -->
+<footer>
+<h2>Ajit Paswan Mukhiya</h2>
+<p>
+ “जनसेवा केवल ज़िमेदारी नही, विश्वास का धर्म है|”
+</p>
+<p style="margin-top:20px;">
+ © 2026 Ajit Paswan Mukhiya. All Rights Reserved.
+</p>
+</footer>
+<script>
+    /* MOBILE NAVIGATION */
+
+const hamburger = document.getElementById('hamburger');
+const mobileMenu = document.getElementById('mobileMenu');
+
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('active');
+  mobileMenu.classList.toggle('active');
+});
+
+/* CLOSE MENU AFTER CLICK */
+
+document.querySelectorAll('.mobile-menu a').forEach(link => {
+  link.addEventListener('click', () => {
+    mobileMenu.classList.remove('active');
+    hamburger.classList.remove('active');
+  });
+});
+const fades = document.querySelectorAll('.fade');
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if(entry.isIntersecting){
+entry.target.classList.add('show');
+}
+});
+});
+fades.forEach(fade => {
+observer.observe(fade);
+});
+
+</script>
+</body>
+</html>
